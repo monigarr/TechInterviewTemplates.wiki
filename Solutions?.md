@@ -19,9 +19,10 @@
 * promotes and feeds a culture of professionalism, dignity and respect for all.
 
 # Example: Same Prep for All Tech Talent Prospects (full stack developer)
-* Open Source GitHub Directory for specific company and specific job opening includes all the following for the prospect to review and prepare themselves to prove they are willing and able to do the job being interviewed for:
+### Open Source Public Available for:
+* specific company & specific job opening includes all the following for the prospect to review and prepare themselves to prove they are willing and able to do the job being interviewed for:
 * List of actual daily, weekly and annual job tasks.
-* Checklist with Due Date for tech talent to prove they are willing and able to do the job. 
+### Checklist with Due Date for tech talent to prove they are willing and able to do the job. 
 * Setup new ruby on rails website with the following requirements:
 * design the new ror website with the following requirements: 
 * answer the following tech questions: 
