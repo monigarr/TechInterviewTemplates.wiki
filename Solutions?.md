@@ -8,3 +8,6 @@
 * using criteria above: create a life long system that monitors each prospects history of strengths.
 * life long system the prospect can share. stats are verified, not fake.
 * using criteria above: life long system helps prospects to help with their individual strengths (instead of focusing on weaknesses, magnifying weaknesses, interview process that demoralizes, disrespects and devalues a human).
+
+# Third Party Interview Process
+* stop expecting humans to interview prospects they can potentially feel threatened by (ego, fear of losing their own opportunities to the prospect being interviewed.
