@@ -11,3 +11,9 @@
 
 # Third Party Interview Process
 * stop expecting humans to interview prospects they can potentially feel threatened by (ego, fear of losing their own opportunities to the prospect being interviewed.
+
+# Position Teams to Win
+* removal of ego based, ism based hiring decisions:
+** puts focus on team's common goals and success criteria.
+** maintains dignity & respect for everyone involved: managers, tech talent, hr...
+** promotes and feeds a culture of professionalism, dignity and respect for all.
