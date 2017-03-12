@@ -18,7 +18,7 @@
 * maintains dignity & respect for everyone involved: managers, tech talent, hr...
 * promotes and feeds a culture of professionalism, dignity and respect for all.
 
-# Example: Same Preparation for All Tech Talent Prospects (full stack developer)
+# Example: Same Prep for All Tech Talent Prospects (full stack developer)
 * Open Source GitHub Directory for specific company and specific job opening includes all the following for the prospect to review and prepare themselves to prove they are willing and able to do the job being interviewed for:
 * List of actual daily, weekly and annual job tasks.
 * Checklist with Due Date for tech talent to prove they are willing and able to do the job. 
