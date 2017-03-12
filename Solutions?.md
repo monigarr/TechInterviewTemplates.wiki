@@ -14,15 +14,15 @@
 
 # Position Teams to Win
 * removal of ego based, ism based hiring decisions:
-** puts focus on team's common goals and success criteria.
-** maintains dignity & respect for everyone involved: managers, tech talent, hr...
-** promotes and feeds a culture of professionalism, dignity and respect for all.
+* puts focus on team's common goals and success criteria.
+* maintains dignity & respect for everyone involved: managers, tech talent, hr...
+* promotes and feeds a culture of professionalism, dignity and respect for all.
 
 # Example: Same Preparation for All Tech Talent Prospects (full stack developer)
 * Open Source GitHub Directory for specific company and specific job opening includes all the following for the prospect to review and prepare themselves to prove they are willing and able to do the job being interviewed for:
-** List of actual daily, weekly and annual job tasks.
-** Checklist with Due Date for tech talent to prove they are willing and able to do the job. 
-*** Setup new ruby on rails website with the following requirements:
-*** design the new ror website with the following requirements: 
-*** answer the following tech questions: 
-*** instructions for tech talent to submit their ^ ^ anonymously with signed agreement that they are truthful and the work is all their own for the tech interview.
+* List of actual daily, weekly and annual job tasks.
+* Checklist with Due Date for tech talent to prove they are willing and able to do the job. 
+* Setup new ruby on rails website with the following requirements:
+* design the new ror website with the following requirements: 
+* answer the following tech questions: 
+* instructions for tech talent to submit their ^ ^ anonymously with signed agreement that they are truthful and the work is all their own for the tech interview.
